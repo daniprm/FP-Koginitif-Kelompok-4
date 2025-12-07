@@ -6,6 +6,7 @@ import com.wisata.recommendation.model.Preference;
 import com.wisata.recommendation.model.User;
 import lombok.extern.slf4j.Slf4j;
 import org.semanticweb.owlapi.apibinding.OWLManager;
+import org.semanticweb.owlapi.formats.RDFXMLDocumentFormat;
 import org.semanticweb.owlapi.model.*;
 import org.semanticweb.owlapi.reasoner.OWLReasoner;
 import org.semanticweb.owlapi.reasoner.OWLReasonerFactory;
@@ -163,7 +164,10 @@ public class OntologyService {
         
         // STEP 5: Save ontology to FP.rdf (including inferred recommendations)
         log.info("Saving ontology with {} new inferred axioms to: {}", inferredCount, ontologyPath);
-        manager.saveOntology(ontology, IRI.create(new File(ontologyPath)));
+        RDFXMLDocumentFormat rdfxmlFormat = new RDFXMLDocumentFormat();
+        // Set prefix to preserve namespace in output
+        rdfxmlFormat.setPrefix("FP-Kognitif", NAMESPACE);
+        manager.saveOntology(ontology, rdfxmlFormat, IRI.create(new File(ontologyPath)));
         log.info("Ontology saved successfully to FP.rdf");
         
         // STEP 6: Final flush to ensure reasoner is synchronized with ontology
@@ -413,7 +417,9 @@ public class OntologyService {
         addDataProperty(userIndividual, "longitude", 112.768845);
         
         // Save to ontology file
-        manager.saveOntology(ontology, IRI.create(new File(ontologyPath)));
+        RDFXMLDocumentFormat rdfxmlFormat = new RDFXMLDocumentFormat();
+        rdfxmlFormat.setPrefix("FP-Kognitif", NAMESPACE);
+        manager.saveOntology(ontology, rdfxmlFormat, IRI.create(new File(ontologyPath)));
         reasoner.flush();
         
         log.info("User created successfully: {}", userUri);
@@ -450,11 +456,12 @@ public class OntologyService {
         removeDataPropertyAssertions(user, lonProperty);
         
         // Add new location data
-        addDataProperty(user, "latitude", latitude);
         addDataProperty(user, "longitude", longitude);
         
         // Save to ontology file
-        manager.saveOntology(ontology, IRI.create(new File(ontologyPath)));
+        RDFXMLDocumentFormat rdfxmlFormat = new RDFXMLDocumentFormat();
+        rdfxmlFormat.setPrefix("FP-Kognitif", NAMESPACE);
+        manager.saveOntology(ontology, rdfxmlFormat, IRI.create(new File(ontologyPath)));
         reasoner.flush();
         
         log.info("Location updated successfully for user: {}", userUri);

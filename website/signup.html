@@ -163,9 +163,16 @@
       }
 
       @keyframes shake {
-        0%, 100% { transform: translateX(0); }
-        25% { transform: translateX(-10px); }
-        75% { transform: translateX(10px); }
+        0%,
+        100% {
+          transform: translateX(0);
+        }
+        25% {
+          transform: translateX(-10px);
+        }
+        75% {
+          transform: translateX(10px);
+        }
       }
 
       .login-link {
@@ -203,8 +210,12 @@
       }
 
       @keyframes spin {
-        0% { transform: rotate(0deg); }
-        100% { transform: rotate(360deg); }
+        0% {
+          transform: rotate(0deg);
+        }
+        100% {
+          transform: rotate(360deg);
+        }
       }
 
       .password-hint {
@@ -298,8 +309,9 @@
           const nama = document.getElementById('nama').value;
           const email = document.getElementById('email').value;
           const password = document.getElementById('password').value;
-          const confirmPassword = document.getElementById('confirmPassword').value;
-          
+          const confirmPassword =
+            document.getElementById('confirmPassword').value;
+
           const errorMessage = document.getElementById('errorMessage');
           const successMessage = document.getElementById('successMessage');
           const signupBtn = document.getElementById('signupBtn');
@@ -311,7 +323,8 @@
 
           // Validate passwords match
           if (password !== confirmPassword) {
-            errorMessage.textContent = 'Password dan konfirmasi password tidak cocok';
+            errorMessage.textContent =
+              'Password dan konfirmasi password tidak cocok';
             errorMessage.classList.add('show');
             return;
           }
@@ -334,7 +347,8 @@
 
             if (result.success) {
               // Show success message
-              successMessage.textContent = 'Pendaftaran berhasil! Mengalihkan ke halaman login...';
+              successMessage.textContent =
+                'Pendaftaran berhasil! Mengalihkan ke halaman login...';
               successMessage.classList.add('show');
               signupBtn.textContent = '✓ Berhasil!';
 
@@ -344,7 +358,8 @@
               }, 2000);
             } else {
               // Show error
-              errorMessage.textContent = result.error || 'Pendaftaran gagal. Silakan coba lagi.';
+              errorMessage.textContent =
+                result.error || 'Pendaftaran gagal. Silakan coba lagi.';
               errorMessage.classList.add('show');
               signupBtn.disabled = false;
               signupBtn.textContent = 'Daftar Sekarang';
@@ -352,7 +367,8 @@
             }
           } catch (error) {
             console.error('Signup error:', error);
-            errorMessage.textContent = 'Terjadi kesalahan. Pastikan server API berjalan.';
+            errorMessage.textContent =
+              'Terjadi kesalahan. Pastikan server API berjalan.';
             errorMessage.classList.add('show');
             signupBtn.disabled = false;
             signupBtn.textContent = 'Daftar Sekarang';

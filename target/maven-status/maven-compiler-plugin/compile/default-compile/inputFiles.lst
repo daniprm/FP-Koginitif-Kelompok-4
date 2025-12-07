@@ -2,9 +2,13 @@ C:\Users\rahma\Documents\Kuliah\Semester 7\Kogni\FP-Koginitif-Kelompok-4\src\mai
 C:\Users\rahma\Documents\Kuliah\Semester 7\Kogni\FP-Koginitif-Kelompok-4\src\main\java\com\wisata\recommendation\dto\RecommendationRequest.java
 C:\Users\rahma\Documents\Kuliah\Semester 7\Kogni\FP-Koginitif-Kelompok-4\src\main\java\com\wisata\recommendation\service\OntologyService.java
 C:\Users\rahma\Documents\Kuliah\Semester 7\Kogni\FP-Koginitif-Kelompok-4\src\main\java\com\wisata\recommendation\WisataRecommendationApplication.java
+C:\Users\rahma\Documents\Kuliah\Semester 7\Kogni\FP-Koginitif-Kelompok-4\src\main\java\com\wisata\recommendation\dto\LocationResponse.java
 C:\Users\rahma\Documents\Kuliah\Semester 7\Kogni\FP-Koginitif-Kelompok-4\src\main\java\com\wisata\recommendation\dto\ApiResponse.java
+C:\Users\rahma\Documents\Kuliah\Semester 7\Kogni\FP-Koginitif-Kelompok-4\src\main\java\com\wisata\recommendation\dto\SignupRequest.java
 C:\Users\rahma\Documents\Kuliah\Semester 7\Kogni\FP-Koginitif-Kelompok-4\src\main\java\com\wisata\recommendation\model\Preference.java
 C:\Users\rahma\Documents\Kuliah\Semester 7\Kogni\FP-Koginitif-Kelompok-4\src\main\java\com\wisata\recommendation\service\RecommendationService.java
+C:\Users\rahma\Documents\Kuliah\Semester 7\Kogni\FP-Koginitif-Kelompok-4\src\main\java\com\wisata\recommendation\controller\UserController.java
+C:\Users\rahma\Documents\Kuliah\Semester 7\Kogni\FP-Koginitif-Kelompok-4\src\main\java\com\wisata\recommendation\dto\LocationRequest.java
 C:\Users\rahma\Documents\Kuliah\Semester 7\Kogni\FP-Koginitif-Kelompok-4\src\main\java\com\wisata\recommendation\dto\LoginRequest.java
 C:\Users\rahma\Documents\Kuliah\Semester 7\Kogni\FP-Koginitif-Kelompok-4\src\main\java\com\wisata\recommendation\controller\RecommendationController.java
 C:\Users\rahma\Documents\Kuliah\Semester 7\Kogni\FP-Koginitif-Kelompok-4\src\main\java\com\wisata\recommendation\controller\AuthController.java
