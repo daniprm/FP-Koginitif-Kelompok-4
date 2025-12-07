@@ -1,0 +1,1816 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif/"
+     xml:base="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif/"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:swrl="http://www.w3.org/2003/11/swrl#"
+     xmlns:swrla="http://swrl.stanford.edu/ontologies/3.3/swrla.owl#"
+     xmlns:swrlb="http://www.w3.org/2003/11/swrlb#"
+     xmlns:FP-Kognitif="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#">
+    <owl:Ontology rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Annotation properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+    
+
+
+    <!-- http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled -->
+
+
+    <owl:AnnotationProperty rdf:about="http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#afiliasiDestinasi -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#afiliasiDestinasi">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#KategoriPreferensi"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Destinasi"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#direkomendasikan -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#direkomendasikan">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#User"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Destinasi"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#menyukai -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#menyukai">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#User"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#KategoriPreferensi"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#email -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#email">
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#jarakDariUser -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#jarakDariUser">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Destinasi"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+        <rdfs:comment>Jarak dalam kilometer dari lokasi user ke destinasi</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#latitude -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#latitude">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#longitude -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#longitude">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#nama -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#nama">
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#namaUser -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#namaUser"/>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#password -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#password">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#ratingDestinasi -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#ratingDestinasi">
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Destinasi -->
+
+
+    <owl:Class rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Destinasi"/>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#KategoriPreferensi -->
+
+
+    <owl:Class rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#KategoriPreferensi"/>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#User -->
+
+
+    <owl:Class rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#User"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Atap_Rasa -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Atap_Rasa">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Destinasi"/>
+        <FP-Kognitif:latitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">-7.336174149</FP-Kognitif:latitude>
+        <FP-Kognitif:longitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">112.7297741</FP-Kognitif:longitude>
+        <FP-Kognitif:nama>Atap Rasa</FP-Kognitif:nama>
+        <FP-Kognitif:ratingDestinasi rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4.7</FP-Kognitif:ratingDestinasi>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Ayam_Bakar_Pak_D_Mulyosari -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Ayam_Bakar_Pak_D_Mulyosari">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Destinasi"/>
+        <FP-Kognitif:latitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">-7.270387319</FP-Kognitif:latitude>
+        <FP-Kognitif:longitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">112.7968816</FP-Kognitif:longitude>
+        <FP-Kognitif:nama>Ayam Bakar Pak D Mulyosari</FP-Kognitif:nama>
+        <FP-Kognitif:ratingDestinasi rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4.2</FP-Kognitif:ratingDestinasi>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#BG_Junction -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#BG_Junction">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Destinasi"/>
+        <FP-Kognitif:latitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">-7.2553559</FP-Kognitif:latitude>
+        <FP-Kognitif:longitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">112.7337931</FP-Kognitif:longitude>
+        <FP-Kognitif:nama>BG Junction</FP-Kognitif:nama>
+        <FP-Kognitif:ratingDestinasi rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4.6</FP-Kognitif:ratingDestinasi>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Bebek_Sinjay_Palupi_Rungkut -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Bebek_Sinjay_Palupi_Rungkut">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Destinasi"/>
+        <FP-Kognitif:latitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">-7.323576856</FP-Kognitif:latitude>
+        <FP-Kognitif:latitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">112.772013</FP-Kognitif:latitude>
+        <FP-Kognitif:nama>Bebek Sinjay Palupi Rungkut</FP-Kognitif:nama>
+        <FP-Kognitif:ratingDestinasi rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4.6</FP-Kognitif:ratingDestinasi>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Bogajaya_Genteng_Besar -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Bogajaya_Genteng_Besar">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Destinasi"/>
+        <FP-Kognitif:latitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">-7.258747403</FP-Kognitif:latitude>
+        <FP-Kognitif:longitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">112.7399624</FP-Kognitif:longitude>
+        <FP-Kognitif:nama>Bogajaya Genteng Besar</FP-Kognitif:nama>
+        <FP-Kognitif:ratingDestinasi rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4.6</FP-Kognitif:ratingDestinasi>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Bogajaya_Merr_221_line -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Bogajaya_Merr_221_line">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Destinasi"/>
+        <FP-Kognitif:latitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">-7.296226958</FP-Kognitif:latitude>
+        <FP-Kognitif:longitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">112.7821873</FP-Kognitif:longitude>
+        <FP-Kognitif:nama>Bogajaya Merr 221 line</FP-Kognitif:nama>
+        <FP-Kognitif:ratingDestinasi rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4.4</FP-Kognitif:ratingDestinasi>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Cak_Har -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Cak_Har">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Destinasi"/>
+        <FP-Kognitif:latitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">-7.294993757</FP-Kognitif:latitude>
+        <FP-Kognitif:longitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">112.7812725</FP-Kognitif:longitude>
+        <FP-Kognitif:nama>Cak Har</FP-Kognitif:nama>
+        <FP-Kognitif:ratingDestinasi rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4.5</FP-Kognitif:ratingDestinasi>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Ciputra_World_Mall_Surabaya -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Ciputra_World_Mall_Surabaya">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Destinasi"/>
+        <FP-Kognitif:latitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">-7.293017</FP-Kognitif:latitude>
+        <FP-Kognitif:longitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">112.717147</FP-Kognitif:longitude>
+        <FP-Kognitif:nama>Ciputra World Mall Surabaya (CIWO)</FP-Kognitif:nama>
+        <FP-Kognitif:ratingDestinasi rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4.6</FP-Kognitif:ratingDestinasi>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Dani -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Dani">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#User"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Atap_Rasa"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Bogajaya_Genteng_Besar"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Bogajaya_Merr_221_line"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Doux_Butter"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Es_Kacang_Ijo_Man_Men"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Es_Pisang_Ijo_Pallu_Butung"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Ice_Cream_Solaria"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Kampung_Kue"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Mirota_Batik_dan_Handicraft"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Panen_Raya"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Pasar_Bunga_Kayoon"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Pasar_Bunga_dan_Pasar_Burung_Bratang"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Pisang_Meler_Airlangga_2"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Pusat_Oleh-Oleh_Bu_Rudy"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Pusat_Oleh_Oleh_Keranjang_Kenangan"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Pusat_Oleh_Oleh_Khas_Surabaya"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Pusat_Oleh_Oleh_Khas_Surabaya_dan_Jawa_Timur_CRS"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Siomay_AMA"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Siropen"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Spikoe_Resep_Kuno"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Surabaya_Kriya_Gallery_SIOLA"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Toko_Oleh_Oleh_Panen_Raya"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Waroeng_Soerabi_Bandoeng_Surabaya"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Wisata_Rasa_Basuki_Rahmat"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Wisata_Rasa_Dharmahusada"/>
+        <FP-Kognitif:menyukai rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Pref_Dessert"/>
+        <FP-Kognitif:menyukai rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Pref_OlehOleh"/>
+        <FP-Kognitif:email>dani@mail.com</FP-Kognitif:email>
+        <FP-Kognitif:latitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">-7.256577661979336</FP-Kognitif:latitude>
+        <FP-Kognitif:longitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">112.77963966082078</FP-Kognitif:longitude>
+        <FP-Kognitif:nama>Dani</FP-Kognitif:nama>
+        <FP-Kognitif:password>asdf</FP-Kognitif:password>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Dapoer_Kecombrang_Surabaya -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Dapoer_Kecombrang_Surabaya">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Destinasi"/>
+        <FP-Kognitif:latitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">-7.308722492</FP-Kognitif:latitude>
+        <FP-Kognitif:longitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">112.7885634</FP-Kognitif:longitude>
+        <FP-Kognitif:nama>Dapoer Kecombrang Surabaya</FP-Kognitif:nama>
+        <FP-Kognitif:ratingDestinasi rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4.9</FP-Kognitif:ratingDestinasi>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Darmo_Trade_Center -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Darmo_Trade_Center">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Destinasi"/>
+        <FP-Kognitif:latitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">-7.302084</FP-Kognitif:latitude>
+        <FP-Kognitif:longitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">112.735917</FP-Kognitif:longitude>
+        <FP-Kognitif:nama>Darmo Trade Center (DTC)</FP-Kognitif:nama>
+        <FP-Kognitif:ratingDestinasi rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4.3</FP-Kognitif:ratingDestinasi>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Depot_Bu_Rudy_Dharmahusada -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Depot_Bu_Rudy_Dharmahusada">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Destinasi"/>
+        <FP-Kognitif:latitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">-7.267151383</FP-Kognitif:latitude>
+        <FP-Kognitif:longitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">112.7701755</FP-Kognitif:longitude>
+        <FP-Kognitif:nama>Depot Bu Rudy Dharmahusada</FP-Kognitif:nama>
+        <FP-Kognitif:ratingDestinasi rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4.5</FP-Kognitif:ratingDestinasi>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Doux_Butter -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Doux_Butter">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Destinasi"/>
+        <FP-Kognitif:latitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">-7.265674</FP-Kognitif:latitude>
+        <FP-Kognitif:longitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">112.796103</FP-Kognitif:longitude>
+        <FP-Kognitif:nama>Doux Butter</FP-Kognitif:nama>
+        <FP-Kognitif:ratingDestinasi rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4.9</FP-Kognitif:ratingDestinasi>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Es_Kacang_Ijo_Man_Men -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Es_Kacang_Ijo_Man_Men">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Destinasi"/>
+        <FP-Kognitif:latitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">-7.266097</FP-Kognitif:latitude>
+        <FP-Kognitif:longitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">112.728481</FP-Kognitif:longitude>
+        <FP-Kognitif:nama>Es Kacang Ijo Man Men</FP-Kognitif:nama>
+        <FP-Kognitif:ratingDestinasi rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4.6</FP-Kognitif:ratingDestinasi>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Es_Pisang_Ijo_Pallu_Butung -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Es_Pisang_Ijo_Pallu_Butung">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Destinasi"/>
+        <FP-Kognitif:latitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">-7.3173555</FP-Kognitif:latitude>
+        <FP-Kognitif:longitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">112.7468281</FP-Kognitif:longitude>
+        <FP-Kognitif:nama>Es Pisang Ijo Pallu Butung</FP-Kognitif:nama>
+        <FP-Kognitif:ratingDestinasi rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4.6</FP-Kognitif:ratingDestinasi>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Ice_Cream_Solaria -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Ice_Cream_Solaria">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Destinasi"/>
+        <FP-Kognitif:latitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">-7.306704908</FP-Kognitif:latitude>
+        <FP-Kognitif:longitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">112.7345747</FP-Kognitif:longitude>
+        <FP-Kognitif:nama>Ice Cream Solaria</FP-Kognitif:nama>
+        <FP-Kognitif:ratingDestinasi rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4.3</FP-Kognitif:ratingDestinasi>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Kampung_Kue -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Kampung_Kue">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Destinasi"/>
+        <FP-Kognitif:latitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">-7.324722</FP-Kognitif:latitude>
+        <FP-Kognitif:longitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">112.769831</FP-Kognitif:longitude>
+        <FP-Kognitif:nama>Kampung Kue</FP-Kognitif:nama>
+        <FP-Kognitif:ratingDestinasi rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4.6</FP-Kognitif:ratingDestinasi>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Kebun_Bibit_dan_Taman_Flora -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Kebun_Bibit_dan_Taman_Flora">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Destinasi"/>
+        <FP-Kognitif:latitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">-7.295196</FP-Kognitif:latitude>
+        <FP-Kognitif:longitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">112.759935</FP-Kognitif:longitude>
+        <FP-Kognitif:nama>Kebun Bibit dan Taman Flora</FP-Kognitif:nama>
+        <FP-Kognitif:ratingDestinasi rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4.7</FP-Kognitif:ratingDestinasi>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Kenjeran_Park -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Kenjeran_Park">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Destinasi"/>
+        <FP-Kognitif:latitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">-7.252296</FP-Kognitif:latitude>
+        <FP-Kognitif:longitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">112.796695</FP-Kognitif:longitude>
+        <FP-Kognitif:nama>Kenjeran Park</FP-Kognitif:nama>
+        <FP-Kognitif:ratingDestinasi rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4.2</FP-Kognitif:ratingDestinasi>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Lagoon_Avenue_Mall_Sungkono -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Lagoon_Avenue_Mall_Sungkono">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Destinasi"/>
+        <FP-Kognitif:latitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">-7.289699</FP-Kognitif:latitude>
+        <FP-Kognitif:longitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">112.704489</FP-Kognitif:longitude>
+        <FP-Kognitif:nama>Lagoon Avenue Mall Sungkono</FP-Kognitif:nama>
+        <FP-Kognitif:ratingDestinasi rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4.4</FP-Kognitif:ratingDestinasi>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Layar_Seafood_Manyar_Kertoarjo -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Layar_Seafood_Manyar_Kertoarjo">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Destinasi"/>
+        <FP-Kognitif:nama>Layar Seafood Manyar Kertoarjo</FP-Kognitif:nama>
+        <FP-Kognitif:ratingDestinasi rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">-7.279355226</FP-Kognitif:ratingDestinasi>
+        <FP-Kognitif:ratingDestinasi rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">112.7665825</FP-Kognitif:ratingDestinasi>
+        <FP-Kognitif:ratingDestinasi rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4.7</FP-Kognitif:ratingDestinasi>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Mall_Pasar_Atom -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Mall_Pasar_Atom">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Destinasi"/>
+        <FP-Kognitif:latitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">-7.2417083</FP-Kognitif:latitude>
+        <FP-Kognitif:longitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">112.7439575</FP-Kognitif:longitude>
+        <FP-Kognitif:nama>Mall Pasar Atom</FP-Kognitif:nama>
+        <FP-Kognitif:ratingDestinasi rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4.5</FP-Kognitif:ratingDestinasi>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Mirota_Batik_dan_Handicraft -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Mirota_Batik_dan_Handicraft">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Destinasi"/>
+        <FP-Kognitif:latitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">-7.276708517</FP-Kognitif:latitude>
+        <FP-Kognitif:longitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">112.7473842</FP-Kognitif:longitude>
+        <FP-Kognitif:nama>Mirota Batik dan Handicraft</FP-Kognitif:nama>
+        <FP-Kognitif:ratingDestinasi rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4.5</FP-Kognitif:ratingDestinasi>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Monumen_Gubernur_Surya_dan_Taman_Apsari -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Monumen_Gubernur_Surya_dan_Taman_Apsari">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Destinasi"/>
+        <FP-Kognitif:latitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">-7.2636347</FP-Kognitif:latitude>
+        <FP-Kognitif:longitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">112.7425622</FP-Kognitif:longitude>
+        <FP-Kognitif:nama>Monumen Gubernur Surya dan Taman Apsari</FP-Kognitif:nama>
+        <FP-Kognitif:ratingDestinasi rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4.5</FP-Kognitif:ratingDestinasi>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Monumen_Tugu_Pahlawan_dan_Museum_Sepuluh_Nopember -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Monumen_Tugu_Pahlawan_dan_Museum_Sepuluh_Nopember">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Destinasi"/>
+        <FP-Kognitif:latitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">-7.245833042</FP-Kognitif:latitude>
+        <FP-Kognitif:longitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">112.7378154</FP-Kognitif:longitude>
+        <FP-Kognitif:longitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4.7</FP-Kognitif:longitude>
+        <FP-Kognitif:nama>Monumen Tugu Pahlawan dan Museum Sepuluh Nopember</FP-Kognitif:nama>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Mr_Sumo_Ayce -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Mr_Sumo_Ayce">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Destinasi"/>
+        <FP-Kognitif:latitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">-7.313958119</FP-Kognitif:latitude>
+        <FP-Kognitif:longitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">112.7800612</FP-Kognitif:longitude>
+        <FP-Kognitif:nama>Mr Sumo Ayce</FP-Kognitif:nama>
+        <FP-Kognitif:ratingDestinasi rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4.9</FP-Kognitif:ratingDestinasi>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Museum_Etnografi -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Museum_Etnografi">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Destinasi"/>
+        <FP-Kognitif:latitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">-7.272492</FP-Kognitif:latitude>
+        <FP-Kognitif:longitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">112.757315</FP-Kognitif:longitude>
+        <FP-Kognitif:nama>Museum Etnografi</FP-Kognitif:nama>
+        <FP-Kognitif:ratingDestinasi rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4.6</FP-Kognitif:ratingDestinasi>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Museum_H.O.S_Tjokroaminoto -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Museum_H.O.S_Tjokroaminoto">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Destinasi"/>
+        <FP-Kognitif:latitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">-7.2525419</FP-Kognitif:latitude>
+        <FP-Kognitif:longitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">112.737776</FP-Kognitif:longitude>
+        <FP-Kognitif:nama>Museum H.O.S Tjokroaminoto</FP-Kognitif:nama>
+        <FP-Kognitif:ratingDestinasi rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4.8</FP-Kognitif:ratingDestinasi>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Museum_Loka_Jala_Crana -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Museum_Loka_Jala_Crana">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Destinasi"/>
+        <FP-Kognitif:latitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">-7.227185</FP-Kognitif:latitude>
+        <FP-Kognitif:longitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">112.718997</FP-Kognitif:longitude>
+        <FP-Kognitif:nama>Museum Loka Jala Crana</FP-Kognitif:nama>
+        <FP-Kognitif:ratingDestinasi rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4.5</FP-Kognitif:ratingDestinasi>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Museum_Olahraga_Surabaya -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Museum_Olahraga_Surabaya">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Destinasi"/>
+        <FP-Kognitif:latitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">-7.2867947</FP-Kognitif:latitude>
+        <FP-Kognitif:longitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">112.7310405</FP-Kognitif:longitude>
+        <FP-Kognitif:nama>namaDestinasi
+Museum Olahraga Surabaya</FP-Kognitif:nama>
+        <FP-Kognitif:ratingDestinasi rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4.7</FP-Kognitif:ratingDestinasi>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Museum_Pendidikan_Surabaya -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Museum_Pendidikan_Surabaya">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Destinasi"/>
+        <FP-Kognitif:latitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">-7.2562147</FP-Kognitif:latitude>
+        <FP-Kognitif:longitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">112.7429471</FP-Kognitif:longitude>
+        <FP-Kognitif:nama>Museum Pendidikan Surabaya</FP-Kognitif:nama>
+        <FP-Kognitif:ratingDestinasi rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4.8</FP-Kognitif:ratingDestinasi>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Museum_Pusat_Angkatan_Laut -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Museum_Pusat_Angkatan_Laut">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Destinasi"/>
+        <FP-Kognitif:latitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">-7.2218125</FP-Kognitif:latitude>
+        <FP-Kognitif:longitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">112.7400625</FP-Kognitif:longitude>
+        <FP-Kognitif:nama>Museum Pusat Angkatan Laut</FP-Kognitif:nama>
+        <FP-Kognitif:ratingDestinasi rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4.8</FP-Kognitif:ratingDestinasi>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Museum_Surabaya -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Museum_Surabaya">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Destinasi"/>
+        <FP-Kognitif:latitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">-7.2561991</FP-Kognitif:latitude>
+        <FP-Kognitif:longitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">112.7378506</FP-Kognitif:longitude>
+        <FP-Kognitif:nama>Museum Surabaya</FP-Kognitif:nama>
+        <FP-Kognitif:ratingDestinasi rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4.6</FP-Kognitif:ratingDestinasi>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Museum_WR_Soepratman -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Museum_WR_Soepratman">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Destinasi"/>
+        <FP-Kognitif:latitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">-7.2506354</FP-Kognitif:latitude>
+        <FP-Kognitif:longitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">112.7537695</FP-Kognitif:longitude>
+        <FP-Kognitif:nama>Museum WR Soepratman</FP-Kognitif:nama>
+        <FP-Kognitif:ratingDestinasi rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4.8</FP-Kognitif:ratingDestinasi>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Naylah -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Naylah">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#User"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Atap_Rasa"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#BG_Junction"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Bogajaya_Genteng_Besar"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Bogajaya_Merr_221_line"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Ciputra_World_Mall_Surabaya"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Darmo_Trade_Center"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Lagoon_Avenue_Mall_Sungkono"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Mall_Pasar_Atom"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Mirota_Batik_dan_Handicraft"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Panen_Raya"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Pasar_Bunga_Kayoon"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Pasar_Bunga_dan_Pasar_Burung_Bratang"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Pusat_Oleh-Oleh_Bu_Rudy"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Pusat_Oleh_Oleh_Keranjang_Kenangan"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Pusat_Oleh_Oleh_Khas_Surabaya"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Pusat_Oleh_Oleh_Khas_Surabaya_dan_Jawa_Timur_CRS"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Royal_Plaza"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Siropen"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Supermal_Pakuwon_Indah_dan_Pakuwon_Trade_Center"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Surabaya_Kriya_Gallery_SIOLA"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Surabaya_Town_Square"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Toko_Oleh_Oleh_Panen_Raya"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Trans_Icon_Mall_Surabaya"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Tunjungan_Plaza"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Wisata_Rasa_Basuki_Rahmat"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Wisata_Rasa_Dharmahusada"/>
+        <FP-Kognitif:menyukai rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Pref_Mall"/>
+        <FP-Kognitif:menyukai rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Pref_OlehOleh"/>
+        <FP-Kognitif:email>naylah@gmail.com</FP-Kognitif:email>
+        <FP-Kognitif:latitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">-7.299128854880979</FP-Kognitif:latitude>
+        <FP-Kognitif:longitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">112.75157249696676</FP-Kognitif:longitude>
+        <FP-Kognitif:nama>Naylah</FP-Kognitif:nama>
+        <FP-Kognitif:password>asdf</FP-Kognitif:password>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Panen_Raya -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Panen_Raya">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Destinasi"/>
+        <FP-Kognitif:latitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">-7.304872273</FP-Kognitif:latitude>
+        <FP-Kognitif:longitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">112.7618102</FP-Kognitif:longitude>
+        <FP-Kognitif:nama>Panen Raya</FP-Kognitif:nama>
+        <FP-Kognitif:ratingDestinasi rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4.3</FP-Kognitif:ratingDestinasi>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Pasar_Bunga_Kayoon -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Pasar_Bunga_Kayoon">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Destinasi"/>
+        <FP-Kognitif:latitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">-7.268888</FP-Kognitif:latitude>
+        <FP-Kognitif:longitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">112.747916</FP-Kognitif:longitude>
+        <FP-Kognitif:nama>Pasar Bunga Kayoon</FP-Kognitif:nama>
+        <FP-Kognitif:ratingDestinasi rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4.4</FP-Kognitif:ratingDestinasi>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Pasar_Bunga_dan_Pasar_Burung_Bratang -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Pasar_Bunga_dan_Pasar_Burung_Bratang">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Destinasi"/>
+        <FP-Kognitif:latitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">-7.297429</FP-Kognitif:latitude>
+        <FP-Kognitif:longitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">112.757856</FP-Kognitif:longitude>
+        <FP-Kognitif:nama>Pasar Bunga dan Pasar Burung Bratang</FP-Kognitif:nama>
+        <FP-Kognitif:ratingDestinasi rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4.3</FP-Kognitif:ratingDestinasi>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Pisang_Meler_Airlangga_2 -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Pisang_Meler_Airlangga_2">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Destinasi"/>
+        <FP-Kognitif:latitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">-7.272311</FP-Kognitif:latitude>
+        <FP-Kognitif:longitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">112.7561819</FP-Kognitif:longitude>
+        <FP-Kognitif:nama>Pisang Meler Airlangga 2</FP-Kognitif:nama>
+        <FP-Kognitif:ratingDestinasi rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4.5</FP-Kognitif:ratingDestinasi>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Pref_Dessert -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Pref_Dessert">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#KategoriPreferensi"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Doux_Butter"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Es_Kacang_Ijo_Man_Men"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Es_Pisang_Ijo_Pallu_Butung"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Ice_Cream_Solaria"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Kampung_Kue"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Pisang_Meler_Airlangga_2"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Siomay_AMA"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Spikoe_Resep_Kuno"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Waroeng_Soerabi_Bandoeng_Surabaya"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Pref_Mall -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Pref_Mall">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#KategoriPreferensi"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#BG_Junction"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Ciputra_World_Mall_Surabaya"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Darmo_Trade_Center"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Lagoon_Avenue_Mall_Sungkono"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Mall_Pasar_Atom"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Royal_Plaza"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Supermal_Pakuwon_Indah_dan_Pakuwon_Trade_Center"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Surabaya_Town_Square"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Trans_Icon_Mall_Surabaya"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Tunjungan_Plaza"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Pref_Museum -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Pref_Museum">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#KategoriPreferensi"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Monumen_Tugu_Pahlawan_dan_Museum_Sepuluh_Nopember"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Museum_Etnografi"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Museum_H.O.S_Tjokroaminoto"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Museum_Loka_Jala_Crana"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Museum_Olahraga_Surabaya"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Museum_Pendidikan_Surabaya"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Museum_Pusat_Angkatan_Laut"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Museum_Surabaya"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Museum_WR_Soepratman"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Gedung_Nasional_Indonesia_&amp;_Dr._Soetomo_Museum"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Pref_OlehOleh -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Pref_OlehOleh">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#KategoriPreferensi"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Atap_Rasa"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Bogajaya_Genteng_Besar"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Bogajaya_Merr_221_line"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Mirota_Batik_dan_Handicraft"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Panen_Raya"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Pasar_Bunga_Kayoon"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Pasar_Bunga_dan_Pasar_Burung_Bratang"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Pusat_Oleh-Oleh_Bu_Rudy"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Pusat_Oleh_Oleh_Keranjang_Kenangan"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Pusat_Oleh_Oleh_Khas_Surabaya"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Pusat_Oleh_Oleh_Khas_Surabaya_dan_Jawa_Timur_CRS"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Siropen"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Surabaya_Kriya_Gallery_SIOLA"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Toko_Oleh_Oleh_Panen_Raya"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Wisata_Rasa_Basuki_Rahmat"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Wisata_Rasa_Dharmahusada"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Pref_Restoran -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Pref_Restoran">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#KategoriPreferensi"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Bebek_Sinjay_Palupi_Rungkut"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Dapoer_Kecombrang_Surabaya"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Depot_Bu_Rudy_Dharmahusada"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Layar_Seafood_Manyar_Kertoarjo"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Mr_Sumo_Ayce"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Rumah_Makan_Sop_Konro_Perak"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Steak_Hotel_by_HolyCow"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Tahu_Telor_Pak_Jayen_Pusat"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Tanoshi_Sushi"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Urban_Wagyu_Mayjend_Yono_Soewoyo"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Pref_Sejarah -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Pref_Sejarah">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#KategoriPreferensi"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Monumen_Tugu_Pahlawan_dan_Museum_Sepuluh_Nopember"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Museum_Etnografi"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Museum_H.O.S_Tjokroaminoto"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Museum_Loka_Jala_Crana"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Museum_Olahraga_Surabaya"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Museum_Pendidikan_Surabaya"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Museum_Pusat_Angkatan_Laut"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Museum_Surabaya"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Museum_WR_Soepratman"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Gedung_Nasional_Indonesia_&amp;_Dr._Soetomo_Museum"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Pref_Taman -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Pref_Taman">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#KategoriPreferensi"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Kebun_Bibit_dan_Taman_Flora"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Kenjeran_Park"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Monumen_Gubernur_Surya_dan_Taman_Apsari"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Taman_Anggrek_Sememi"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Taman_Bermain_Atlantis_Land_Kenjeran"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Taman_Budaya_Jawa_Timur"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Taman_Bungkul"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Taman_Hiburan_Pantai_Kenjeran"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Taman_Hutan_Raya_Balasklumprik"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Taman_Hutan_Raya_Jeruk"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Taman_Hutan_Raya_Lempung"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Taman_Hutan_Raya_Pakal"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Taman_Mayangkara"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Pref_Warung -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Pref_Warung">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#KategoriPreferensi"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Ayam_Bakar_Pak_D_Mulyosari"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Cak_Har"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Rawon_Abah_Pangat"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Sate_Asin_Garuda"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Warung_Bu_Minati"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Warung_Bu_Yeni"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Warung_Cak_Pur"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Warung_Seafood_Super_Gizi"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Warung_Taburai_Mulyosari"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Pref_WisataKuliner -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Pref_WisataKuliner">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#KategoriPreferensi"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Ayam_Bakar_Pak_D_Mulyosari"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Bebek_Sinjay_Palupi_Rungkut"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Cak_Har"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Dapoer_Kecombrang_Surabaya"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Depot_Bu_Rudy_Dharmahusada"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Doux_Butter"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Es_Kacang_Ijo_Man_Men"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Es_Pisang_Ijo_Pallu_Butung"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Ice_Cream_Solaria"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Kampung_Kue"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Layar_Seafood_Manyar_Kertoarjo"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Mr_Sumo_Ayce"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Pisang_Meler_Airlangga_2"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Rawon_Abah_Pangat"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Rumah_Makan_Sop_Konro_Perak"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Sate_Asin_Garuda"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Siomay_AMA"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Spikoe_Resep_Kuno"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Steak_Hotel_by_HolyCow"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Tahu_Telor_Pak_Jayen_Pusat"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Tanoshi_Sushi"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Urban_Wagyu_Mayjend_Yono_Soewoyo"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Waroeng_Soerabi_Bandoeng_Surabaya"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Warung_Bu_Minati"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Warung_Bu_Yeni"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Warung_Cak_Pur"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Warung_Seafood_Super_Gizi"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Warung_Taburai_Mulyosari"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Pref_WisataRekreasi -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Pref_WisataRekreasi">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#KategoriPreferensi"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#BG_Junction"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Ciputra_World_Mall_Surabaya"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Darmo_Trade_Center"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Kebun_Bibit_dan_Taman_Flora"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Kenjeran_Park"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Lagoon_Avenue_Mall_Sungkono"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Mall_Pasar_Atom"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Monumen_Gubernur_Surya_dan_Taman_Apsari"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Royal_Plaza"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Supermal_Pakuwon_Indah_dan_Pakuwon_Trade_Center"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Surabaya_Town_Square"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Taman_Anggrek_Sememi"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Taman_Bermain_Atlantis_Land_Kenjeran"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Taman_Budaya_Jawa_Timur"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Taman_Bungkul"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Taman_Hiburan_Pantai_Kenjeran"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Taman_Hutan_Raya_Balasklumprik"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Taman_Hutan_Raya_Jeruk"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Taman_Hutan_Raya_Lempung"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Taman_Hutan_Raya_Pakal"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Taman_Mayangkara"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Trans_Icon_Mall_Surabaya"/>
+        <FP-Kognitif:afiliasiDestinasi rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Tunjungan_Plaza"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Pusat_Oleh-Oleh_Bu_Rudy -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Pusat_Oleh-Oleh_Bu_Rudy">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Destinasi"/>
+        <FP-Kognitif:latitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">-7.2673018</FP-Kognitif:latitude>
+        <FP-Kognitif:longitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">112.7697516</FP-Kognitif:longitude>
+        <FP-Kognitif:nama>Pusat Oleh-Oleh Bu Rudy</FP-Kognitif:nama>
+        <FP-Kognitif:ratingDestinasi rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4.7</FP-Kognitif:ratingDestinasi>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Pusat_Oleh_Oleh_Keranjang_Kenangan -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Pusat_Oleh_Oleh_Keranjang_Kenangan">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Destinasi"/>
+        <FP-Kognitif:latitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">-7.33782866</FP-Kognitif:latitude>
+        <FP-Kognitif:longitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">112.7296689</FP-Kognitif:longitude>
+        <FP-Kognitif:nama>Pusat Oleh Oleh Keranjang Kenangan</FP-Kognitif:nama>
+        <FP-Kognitif:ratingDestinasi rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4.9</FP-Kognitif:ratingDestinasi>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Pusat_Oleh_Oleh_Khas_Surabaya -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Pusat_Oleh_Oleh_Khas_Surabaya">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Destinasi"/>
+        <FP-Kognitif:latitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">-7.267355995</FP-Kognitif:latitude>
+        <FP-Kognitif:longitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">112.7700856</FP-Kognitif:longitude>
+        <FP-Kognitif:nama>Pusat Oleh-Oleh Khas Surabaya</FP-Kognitif:nama>
+        <FP-Kognitif:ratingDestinasi rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4.6</FP-Kognitif:ratingDestinasi>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Pusat_Oleh_Oleh_Khas_Surabaya_dan_Jawa_Timur_CRS -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Pusat_Oleh_Oleh_Khas_Surabaya_dan_Jawa_Timur_CRS">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Destinasi"/>
+        <FP-Kognitif:latitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">-7.287229309</FP-Kognitif:latitude>
+        <FP-Kognitif:longitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">112.7714944</FP-Kognitif:longitude>
+        <FP-Kognitif:nama>Pusat Oleh Oleh Khas Surabaya dan Jawa Timur CRS</FP-Kognitif:nama>
+        <FP-Kognitif:ratingDestinasi rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">5</FP-Kognitif:ratingDestinasi>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Pusat_Oleh_Oleh_Surabaya_By.delyla_catering -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Pusat_Oleh_Oleh_Surabaya_By.delyla_catering">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Destinasi"/>
+        <FP-Kognitif:latitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">-7.258389028</FP-Kognitif:latitude>
+        <FP-Kognitif:longitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">112.739263</FP-Kognitif:longitude>
+        <FP-Kognitif:nama>Pusat Oleh Oleh Surabaya By.delyla catering</FP-Kognitif:nama>
+        <FP-Kognitif:ratingDestinasi rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4.5</FP-Kognitif:ratingDestinasi>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Putri -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Putri">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#User"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Doux_Butter"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Es_Kacang_Ijo_Man_Men"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Es_Pisang_Ijo_Pallu_Butung"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Ice_Cream_Solaria"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Kampung_Kue"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Pisang_Meler_Airlangga_2"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Siomay_AMA"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Spikoe_Resep_Kuno"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Waroeng_Soerabi_Bandoeng_Surabaya"/>
+        <FP-Kognitif:menyukai rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Pref_Dessert"/>
+        <FP-Kognitif:email>putri@gmail.com</FP-Kognitif:email>
+        <FP-Kognitif:latitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">-7.2830875728863305</FP-Kognitif:latitude>
+        <FP-Kognitif:longitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">112.80057979418802</FP-Kognitif:longitude>
+        <FP-Kognitif:nama>Putri</FP-Kognitif:nama>
+        <FP-Kognitif:password>asdf</FP-Kognitif:password>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Rahbar -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Rahbar">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#User"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Ayam_Bakar_Pak_D_Mulyosari"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#BG_Junction"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Cak_Har"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Ciputra_World_Mall_Surabaya"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Darmo_Trade_Center"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Kebun_Bibit_dan_Taman_Flora"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Kenjeran_Park"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Lagoon_Avenue_Mall_Sungkono"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Mall_Pasar_Atom"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Monumen_Gubernur_Surya_dan_Taman_Apsari"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Rawon_Abah_Pangat"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Royal_Plaza"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Sate_Asin_Garuda"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Supermal_Pakuwon_Indah_dan_Pakuwon_Trade_Center"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Surabaya_Town_Square"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Taman_Anggrek_Sememi"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Taman_Bermain_Atlantis_Land_Kenjeran"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Taman_Budaya_Jawa_Timur"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Taman_Bungkul"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Taman_Hiburan_Pantai_Kenjeran"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Taman_Hutan_Raya_Balasklumprik"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Taman_Hutan_Raya_Jeruk"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Taman_Hutan_Raya_Lempung"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Taman_Hutan_Raya_Pakal"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Taman_Mayangkara"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Trans_Icon_Mall_Surabaya"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Tunjungan_Plaza"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Warung_Bu_Minati"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Warung_Bu_Yeni"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Warung_Cak_Pur"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Warung_Seafood_Super_Gizi"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Warung_Taburai_Mulyosari"/>
+        <FP-Kognitif:menyukai rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Pref_Warung"/>
+        <FP-Kognitif:menyukai rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Pref_WisataRekreasi"/>
+        <FP-Kognitif:email>rahbar@mail.com</FP-Kognitif:email>
+        <FP-Kognitif:latitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">-7.280481609067452</FP-Kognitif:latitude>
+        <FP-Kognitif:longitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">112.7967000466469</FP-Kognitif:longitude>
+        <FP-Kognitif:nama>Rahbar</FP-Kognitif:nama>
+        <FP-Kognitif:password>asdf</FP-Kognitif:password>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Rawon_Abah_Pangat -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Rawon_Abah_Pangat">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Destinasi"/>
+        <FP-Kognitif:latitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">-7.255221556</FP-Kognitif:latitude>
+        <FP-Kognitif:longitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">112.7351434</FP-Kognitif:longitude>
+        <FP-Kognitif:nama>Rawon Abah Pangat</FP-Kognitif:nama>
+        <FP-Kognitif:ratingDestinasi rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4.4</FP-Kognitif:ratingDestinasi>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Royal_Plaza -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Royal_Plaza">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Destinasi"/>
+        <FP-Kognitif:latitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">-7.3089332</FP-Kognitif:latitude>
+        <FP-Kognitif:longitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">112.7348904</FP-Kognitif:longitude>
+        <FP-Kognitif:nama>Royal Plaza</FP-Kognitif:nama>
+        <FP-Kognitif:ratingDestinasi rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4.7</FP-Kognitif:ratingDestinasi>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Rumah_Makan_Sop_Konro_Perak -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Rumah_Makan_Sop_Konro_Perak">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Destinasi"/>
+        <FP-Kognitif:latitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">-7.199658859</FP-Kognitif:latitude>
+        <FP-Kognitif:longitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">112.7334383</FP-Kognitif:longitude>
+        <FP-Kognitif:nama>Rumah Makan Sop Konro Perak</FP-Kognitif:nama>
+        <FP-Kognitif:ratingDestinasi rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4.7</FP-Kognitif:ratingDestinasi>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Sate_Asin_Garuda -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Sate_Asin_Garuda">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Destinasi"/>
+        <FP-Kognitif:latitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">-7.280941</FP-Kognitif:latitude>
+        <FP-Kognitif:longitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">112.746563</FP-Kognitif:longitude>
+        <FP-Kognitif:nama>Sate Asin Garuda</FP-Kognitif:nama>
+        <FP-Kognitif:ratingDestinasi rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4.8</FP-Kognitif:ratingDestinasi>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Sheva -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Sheva">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#User"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#BG_Junction"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Bebek_Sinjay_Palupi_Rungkut"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Ciputra_World_Mall_Surabaya"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Dapoer_Kecombrang_Surabaya"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Darmo_Trade_Center"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Depot_Bu_Rudy_Dharmahusada"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Lagoon_Avenue_Mall_Sungkono"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Layar_Seafood_Manyar_Kertoarjo"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Mall_Pasar_Atom"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Monumen_Tugu_Pahlawan_dan_Museum_Sepuluh_Nopember"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Mr_Sumo_Ayce"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Museum_Etnografi"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Museum_H.O.S_Tjokroaminoto"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Museum_Loka_Jala_Crana"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Museum_Olahraga_Surabaya"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Museum_Pendidikan_Surabaya"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Museum_Pusat_Angkatan_Laut"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Museum_Surabaya"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Museum_WR_Soepratman"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Royal_Plaza"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Rumah_Makan_Sop_Konro_Perak"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Steak_Hotel_by_HolyCow"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Supermal_Pakuwon_Indah_dan_Pakuwon_Trade_Center"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Surabaya_Town_Square"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Tahu_Telor_Pak_Jayen_Pusat"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Tanoshi_Sushi"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Trans_Icon_Mall_Surabaya"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Tunjungan_Plaza"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Urban_Wagyu_Mayjend_Yono_Soewoyo"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Gedung_Nasional_Indonesia_&amp;_Dr._Soetomo_Museum"/>
+        <FP-Kognitif:menyukai rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Pref_Mall"/>
+        <FP-Kognitif:menyukai rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Pref_Museum"/>
+        <FP-Kognitif:menyukai rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Pref_Restoran"/>
+        <FP-Kognitif:email>sheva@mail.com</FP-Kognitif:email>
+        <FP-Kognitif:latitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">-7.2823610</FP-Kognitif:latitude>
+        <FP-Kognitif:longitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">112.8012231</FP-Kognitif:longitude>
+        <FP-Kognitif:nama>Sheva</FP-Kognitif:nama>
+        <FP-Kognitif:password>asdf</FP-Kognitif:password>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Siomay_AMA -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Siomay_AMA">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Destinasi"/>
+        <FP-Kognitif:latitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">-7.259327232</FP-Kognitif:latitude>
+        <FP-Kognitif:longitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">112.7237825</FP-Kognitif:longitude>
+        <FP-Kognitif:nama>Siomay AMA</FP-Kognitif:nama>
+        <FP-Kognitif:ratingDestinasi rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">5</FP-Kognitif:ratingDestinasi>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Siropen -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Siropen">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Destinasi"/>
+        <FP-Kognitif:latitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">-7.2373207</FP-Kognitif:latitude>
+        <FP-Kognitif:longitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">112.737195</FP-Kognitif:longitude>
+        <FP-Kognitif:nama>Siropen</FP-Kognitif:nama>
+        <FP-Kognitif:ratingDestinasi rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4.7</FP-Kognitif:ratingDestinasi>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Spikoe_Resep_Kuno -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Spikoe_Resep_Kuno">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Destinasi"/>
+        <FP-Kognitif:latitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">-7.3311105</FP-Kognitif:latitude>
+        <FP-Kognitif:longitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">-7.3311105</FP-Kognitif:longitude>
+        <FP-Kognitif:nama>Spikoe Resep Kuno</FP-Kognitif:nama>
+        <FP-Kognitif:ratingDestinasi rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4.6</FP-Kognitif:ratingDestinasi>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Steak_Hotel_by_HolyCow -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Steak_Hotel_by_HolyCow">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Destinasi"/>
+        <FP-Kognitif:latitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">-7.289842274</FP-Kognitif:latitude>
+        <FP-Kognitif:longitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">112.6747495</FP-Kognitif:longitude>
+        <FP-Kognitif:nama>Steak Hotel by HolyCow</FP-Kognitif:nama>
+        <FP-Kognitif:ratingDestinasi rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4.8</FP-Kognitif:ratingDestinasi>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Supermal_Pakuwon_Indah_dan_Pakuwon_Trade_Center -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Supermal_Pakuwon_Indah_dan_Pakuwon_Trade_Center">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Destinasi"/>
+        <FP-Kognitif:latitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">-7.293435</FP-Kognitif:latitude>
+        <FP-Kognitif:longitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">112.698945</FP-Kognitif:longitude>
+        <FP-Kognitif:nama>Supermal Pakuwon Indah dan Pakuwon Trade Center (PTC)</FP-Kognitif:nama>
+        <FP-Kognitif:ratingDestinasi rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4.7</FP-Kognitif:ratingDestinasi>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Surabaya_Kriya_Gallery_SIOLA -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Surabaya_Kriya_Gallery_SIOLA">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Destinasi"/>
+        <FP-Kognitif:latitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">-7.2562015</FP-Kognitif:latitude>
+        <FP-Kognitif:longitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">112.7374846</FP-Kognitif:longitude>
+        <FP-Kognitif:nama>Surabaya Kriya Gallery SIOLA</FP-Kognitif:nama>
+        <FP-Kognitif:ratingDestinasi rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">5</FP-Kognitif:ratingDestinasi>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Surabaya_Town_Square -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Surabaya_Town_Square">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Destinasi"/>
+        <FP-Kognitif:latitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">-7.293526</FP-Kognitif:latitude>
+        <FP-Kognitif:longitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">112.732124</FP-Kognitif:longitude>
+        <FP-Kognitif:nama>Surabaya Town Square (SUTOS)</FP-Kognitif:nama>
+        <FP-Kognitif:ratingDestinasi rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4.3</FP-Kognitif:ratingDestinasi>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Tahu_Telor_Pak_Jayen_Pusat -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Tahu_Telor_Pak_Jayen_Pusat">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Destinasi"/>
+        <FP-Kognitif:latitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">-7.268097</FP-Kognitif:latitude>
+        <FP-Kognitif:longitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">112.774744</FP-Kognitif:longitude>
+        <FP-Kognitif:nama>Tahu Telor Pak Jayen Pusat</FP-Kognitif:nama>
+        <FP-Kognitif:ratingDestinasi rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4.6</FP-Kognitif:ratingDestinasi>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Taman_Anggrek_Sememi -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Taman_Anggrek_Sememi">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Destinasi"/>
+        <FP-Kognitif:latitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">-7.248209</FP-Kognitif:latitude>
+        <FP-Kognitif:longitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">112.645412</FP-Kognitif:longitude>
+        <FP-Kognitif:nama>Taman Anggrek Sememi</FP-Kognitif:nama>
+        <FP-Kognitif:ratingDestinasi rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4.4</FP-Kognitif:ratingDestinasi>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Taman_Bermain_Atlantis_Land_Kenjeran -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Taman_Bermain_Atlantis_Land_Kenjeran">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Destinasi"/>
+        <FP-Kognitif:latitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">-7.25324</FP-Kognitif:latitude>
+        <FP-Kognitif:longitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">112.8027188</FP-Kognitif:longitude>
+        <FP-Kognitif:nama>Taman Bermain Atlantis Land Kenjeran</FP-Kognitif:nama>
+        <FP-Kognitif:ratingDestinasi rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4.2</FP-Kognitif:ratingDestinasi>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Taman_Budaya_Jawa_Timur -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Taman_Budaya_Jawa_Timur">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Destinasi"/>
+        <FP-Kognitif:latitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">-7.256752</FP-Kognitif:latitude>
+        <FP-Kognitif:longitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">112.739851</FP-Kognitif:longitude>
+        <FP-Kognitif:nama>Taman Budaya Jawa Timur</FP-Kognitif:nama>
+        <FP-Kognitif:ratingDestinasi rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4.6</FP-Kognitif:ratingDestinasi>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Taman_Bungkul -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Taman_Bungkul">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Destinasi"/>
+        <FP-Kognitif:latitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">-7.291347</FP-Kognitif:latitude>
+        <FP-Kognitif:longitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">112.739822</FP-Kognitif:longitude>
+        <FP-Kognitif:nama>Taman Bungkul</FP-Kognitif:nama>
+        <FP-Kognitif:ratingDestinasi rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4.6</FP-Kognitif:ratingDestinasi>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Taman_Hiburan_Pantai_Kenjeran -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Taman_Hiburan_Pantai_Kenjeran">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Destinasi"/>
+        <FP-Kognitif:latitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">-7.237873613</FP-Kognitif:latitude>
+        <FP-Kognitif:longitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">112.7955582</FP-Kognitif:longitude>
+        <FP-Kognitif:nama>Taman Hiburan Pantai Kenjeran</FP-Kognitif:nama>
+        <FP-Kognitif:ratingDestinasi rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4.3</FP-Kognitif:ratingDestinasi>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Taman_Hutan_Raya_Balasklumprik -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Taman_Hutan_Raya_Balasklumprik">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Destinasi"/>
+        <FP-Kognitif:latitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">-7.329665</FP-Kognitif:latitude>
+        <FP-Kognitif:longitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">112.689062</FP-Kognitif:longitude>
+        <FP-Kognitif:nama>Taman Hutan Raya Balasklumprik</FP-Kognitif:nama>
+        <FP-Kognitif:ratingDestinasi rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4.4</FP-Kognitif:ratingDestinasi>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Taman_Hutan_Raya_Jeruk -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Taman_Hutan_Raya_Jeruk">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Destinasi"/>
+        <FP-Kognitif:latitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">-7.30512</FP-Kognitif:latitude>
+        <FP-Kognitif:longitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">112.647348</FP-Kognitif:longitude>
+        <FP-Kognitif:nama>Taman Hutan Raya Jeruk</FP-Kognitif:nama>
+        <FP-Kognitif:ratingDestinasi rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4.5</FP-Kognitif:ratingDestinasi>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Taman_Hutan_Raya_Lempung -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Taman_Hutan_Raya_Lempung">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Destinasi"/>
+        <FP-Kognitif:latitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">-7.265007</FP-Kognitif:latitude>
+        <FP-Kognitif:longitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">112.670936</FP-Kognitif:longitude>
+        <FP-Kognitif:nama>Taman Hutan Raya Lempung</FP-Kognitif:nama>
+        <FP-Kognitif:ratingDestinasi rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4.4</FP-Kognitif:ratingDestinasi>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Taman_Hutan_Raya_Pakal -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Taman_Hutan_Raya_Pakal">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Destinasi"/>
+        <FP-Kognitif:latitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">-7.234979151</FP-Kognitif:latitude>
+        <FP-Kognitif:longitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">112.620798</FP-Kognitif:longitude>
+        <FP-Kognitif:nama>Taman Hutan Raya Pakal</FP-Kognitif:nama>
+        <FP-Kognitif:ratingDestinasi rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4.4</FP-Kognitif:ratingDestinasi>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Taman_Mayangkara -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Taman_Mayangkara">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Destinasi"/>
+        <FP-Kognitif:latitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">-7.306994</FP-Kognitif:latitude>
+        <FP-Kognitif:longitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">112.733335</FP-Kognitif:longitude>
+        <FP-Kognitif:nama>Taman Mayangkara</FP-Kognitif:nama>
+        <FP-Kognitif:ratingDestinasi rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4.5</FP-Kognitif:ratingDestinasi>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Tanoshi_Sushi -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Tanoshi_Sushi">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Destinasi"/>
+        <FP-Kognitif:latitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">-7.287362115680353</FP-Kognitif:latitude>
+        <FP-Kognitif:longitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">112.78365324696274</FP-Kognitif:longitude>
+        <FP-Kognitif:nama>Tanoshi Sushi</FP-Kognitif:nama>
+        <FP-Kognitif:ratingDestinasi rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4.7</FP-Kognitif:ratingDestinasi>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Toko_Oleh_Oleh_Panen_Raya -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Toko_Oleh_Oleh_Panen_Raya">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Destinasi"/>
+        <FP-Kognitif:latitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">-7.258628934</FP-Kognitif:latitude>
+        <FP-Kognitif:longitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">112.7396334</FP-Kognitif:longitude>
+        <FP-Kognitif:nama>Toko Oleh Oleh Panen Raya</FP-Kognitif:nama>
+        <FP-Kognitif:ratingDestinasi rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4.3</FP-Kognitif:ratingDestinasi>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Trans_Icon_Mall_Surabaya -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Trans_Icon_Mall_Surabaya">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Destinasi"/>
+        <FP-Kognitif:latitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">-7.3386863</FP-Kognitif:latitude>
+        <FP-Kognitif:longitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">112.7287286</FP-Kognitif:longitude>
+        <FP-Kognitif:nama>Trans Icon Mall Surabaya</FP-Kognitif:nama>
+        <FP-Kognitif:ratingDestinasi rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4.6</FP-Kognitif:ratingDestinasi>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Tunjungan_Plaza -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Tunjungan_Plaza">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Destinasi"/>
+        <FP-Kognitif:latitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">-7.262363</FP-Kognitif:latitude>
+        <FP-Kognitif:longitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">112.736254</FP-Kognitif:longitude>
+        <FP-Kognitif:nama>Tunjungan Plaza</FP-Kognitif:nama>
+        <FP-Kognitif:ratingDestinasi rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4.7</FP-Kognitif:ratingDestinasi>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Urban_Wagyu_Mayjend_Yono_Soewoyo -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Urban_Wagyu_Mayjend_Yono_Soewoyo">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Destinasi"/>
+        <FP-Kognitif:latitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">-7.27813613709</FP-Kognitif:latitude>
+        <FP-Kognitif:longitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">112.688426604</FP-Kognitif:longitude>
+        <FP-Kognitif:nama>Urban Wagyu Mayjend Yono Soewoyo</FP-Kognitif:nama>
+        <FP-Kognitif:ratingDestinasi rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4.7</FP-Kognitif:ratingDestinasi>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#User_Budi_1765098074374 -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#User_Budi_1765098074374">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#User"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Kebun_Bibit_dan_Taman_Flora"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Kenjeran_Park"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Monumen_Gubernur_Surya_dan_Taman_Apsari"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Monumen_Tugu_Pahlawan_dan_Museum_Sepuluh_Nopember"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Museum_Etnografi"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Museum_H.O.S_Tjokroaminoto"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Museum_Loka_Jala_Crana"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Museum_Olahraga_Surabaya"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Museum_Pendidikan_Surabaya"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Museum_Pusat_Angkatan_Laut"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Museum_Surabaya"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Museum_WR_Soepratman"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Taman_Anggrek_Sememi"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Taman_Bermain_Atlantis_Land_Kenjeran"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Taman_Budaya_Jawa_Timur"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Taman_Bungkul"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Taman_Hiburan_Pantai_Kenjeran"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Taman_Hutan_Raya_Balasklumprik"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Taman_Hutan_Raya_Jeruk"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Taman_Hutan_Raya_Lempung"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Taman_Hutan_Raya_Pakal"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Taman_Mayangkara"/>
+        <FP-Kognitif:direkomendasikan rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Gedung_Nasional_Indonesia_&amp;_Dr._Soetomo_Museum"/>
+        <FP-Kognitif:menyukai rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Pref_Museum"/>
+        <FP-Kognitif:menyukai rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Pref_Taman"/>
+        <FP-Kognitif:email>budi@mail.com</FP-Kognitif:email>
+        <FP-Kognitif:latitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">-7.250445</FP-Kognitif:latitude>
+        <FP-Kognitif:longitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">112.768845</FP-Kognitif:longitude>
+        <FP-Kognitif:namaUser>Budi</FP-Kognitif:namaUser>
+        <FP-Kognitif:password>asdfasdf</FP-Kognitif:password>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#User_tes_1765098493142 -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#User_tes_1765098493142">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#User"/>
+        <FP-Kognitif:email>tes@mail.com</FP-Kognitif:email>
+        <FP-Kognitif:latitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">-7.250445</FP-Kognitif:latitude>
+        <FP-Kognitif:longitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">112.768845</FP-Kognitif:longitude>
+        <FP-Kognitif:namaUser>tes</FP-Kognitif:namaUser>
+        <FP-Kognitif:password>asdfasdf</FP-Kognitif:password>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Waroeng_Soerabi_Bandoeng_Surabaya -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Waroeng_Soerabi_Bandoeng_Surabaya">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Destinasi"/>
+        <FP-Kognitif:latitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">-7.264279454</FP-Kognitif:latitude>
+        <FP-Kognitif:longitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">112.7955793</FP-Kognitif:longitude>
+        <FP-Kognitif:nama>Waroeng Soerabi Bandoeng Surabaya</FP-Kognitif:nama>
+        <FP-Kognitif:ratingDestinasi rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4.3</FP-Kognitif:ratingDestinasi>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Warung_Bu_Minati -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Warung_Bu_Minati">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Destinasi"/>
+        <FP-Kognitif:latitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">-7.286154</FP-Kognitif:latitude>
+        <FP-Kognitif:longitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">112.786137</FP-Kognitif:longitude>
+        <FP-Kognitif:nama>Warung Bu Minati</FP-Kognitif:nama>
+        <FP-Kognitif:ratingDestinasi rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4.8</FP-Kognitif:ratingDestinasi>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Warung_Bu_Yeni -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Warung_Bu_Yeni">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Destinasi"/>
+        <FP-Kognitif:latitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">-7.2520724</FP-Kognitif:latitude>
+        <FP-Kognitif:longitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">112.7687264</FP-Kognitif:longitude>
+        <FP-Kognitif:nama>Warung Bu Yeni</FP-Kognitif:nama>
+        <FP-Kognitif:ratingDestinasi rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4.4</FP-Kognitif:ratingDestinasi>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Warung_Cak_Pur -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Warung_Cak_Pur">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Destinasi"/>
+        <FP-Kognitif:latitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">-7.336595986</FP-Kognitif:latitude>
+        <FP-Kognitif:longitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">112.729651</FP-Kognitif:longitude>
+        <FP-Kognitif:nama>Warung Cak Pur</FP-Kognitif:nama>
+        <FP-Kognitif:ratingDestinasi rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4.5</FP-Kognitif:ratingDestinasi>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Warung_Seafood_Super_Gizi -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Warung_Seafood_Super_Gizi">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Destinasi"/>
+        <FP-Kognitif:latitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">-7.292056643</FP-Kognitif:latitude>
+        <FP-Kognitif:longitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">112.7235267</FP-Kognitif:longitude>
+        <FP-Kognitif:nama>Warung Seafood Super Gizi</FP-Kognitif:nama>
+        <FP-Kognitif:ratingDestinasi rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4.5</FP-Kognitif:ratingDestinasi>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Warung_Taburai_Mulyosari -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Warung_Taburai_Mulyosari">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Destinasi"/>
+        <FP-Kognitif:latitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">-7.264420074</FP-Kognitif:latitude>
+        <FP-Kognitif:longitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">112.7959913</FP-Kognitif:longitude>
+        <FP-Kognitif:nama>Warung Taburai Mulyosari</FP-Kognitif:nama>
+        <FP-Kognitif:ratingDestinasi rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4.7</FP-Kognitif:ratingDestinasi>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Wisata_Rasa_Basuki_Rahmat -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Wisata_Rasa_Basuki_Rahmat">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Destinasi"/>
+        <FP-Kognitif:latitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">-7.267522953</FP-Kognitif:latitude>
+        <FP-Kognitif:longitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">112.7410696</FP-Kognitif:longitude>
+        <FP-Kognitif:nama>Wisata Rasa Basuki Rahmat</FP-Kognitif:nama>
+        <FP-Kognitif:ratingDestinasi rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4.5</FP-Kognitif:ratingDestinasi>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Wisata_Rasa_Dharmahusada -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Wisata_Rasa_Dharmahusada">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Destinasi"/>
+        <FP-Kognitif:latitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">-7.267989295</FP-Kognitif:latitude>
+        <FP-Kognitif:longitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">112.7712152</FP-Kognitif:longitude>
+        <FP-Kognitif:nama>Wisata Rasa Dharmahusada</FP-Kognitif:nama>
+        <FP-Kognitif:ratingDestinasi rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4.3</FP-Kognitif:ratingDestinasi>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Gedung_Nasional_Indonesia_&amp;_Dr._Soetomo_Museum -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Gedung_Nasional_Indonesia_&amp;_Dr._Soetomo_Museum">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Destinasi"/>
+        <FP-Kognitif:latitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">-7.2508131</FP-Kognitif:latitude>
+        <FP-Kognitif:longitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">112.7354375</FP-Kognitif:longitude>
+        <FP-Kognitif:nama>Gedung Nasional Indonesia &amp; Dr. Soetomo Museum</FP-Kognitif:nama>
+        <FP-Kognitif:ratingDestinasi rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4.8</FP-Kognitif:ratingDestinasi>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Rules
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+    <rdf:Description rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif/u">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif/k">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif/d">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description>
+        <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
+        <rdfs:comment></rdfs:comment>
+        <rdfs:label>matchingPreferences</rdfs:label>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#User"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif/u"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                                <swrl:classPredicate rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#KategoriPreferensi"/>
+                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif/k"/>
+                            </rdf:Description>
+                        </rdf:first>
+                        <rdf:rest>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                <rdf:first>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#menyukai"/>
+                                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif/u"/>
+                                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif/k"/>
+                                    </rdf:Description>
+                                </rdf:first>
+                                <rdf:rest>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                        <rdf:first>
+                                            <rdf:Description>
+                                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                                <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#afiliasiDestinasi"/>
+                                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif/k"/>
+                                                <swrl:argument2 rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif/d"/>
+                                            </rdf:Description>
+                                        </rdf:first>
+                                        <rdf:rest>
+                                            <rdf:Description>
+                                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                                <rdf:first>
+                                                    <rdf:Description>
+                                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                                                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#Destinasi"/>
+                                                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif/d"/>
+                                                    </rdf:Description>
+                                                </rdf:first>
+                                                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                                            </rdf:Description>
+                                        </rdf:rest>
+                                    </rdf:Description>
+                                </rdf:rest>
+                            </rdf:Description>
+                        </rdf:rest>
+                    </rdf:Description>
+                </rdf:rest>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif#direkomendasikan"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif/u"/>
+                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/dani/ontologies/2025/10/FP-Kognitif/d"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 5.1.20.2022-02-19T16:38:31Z) https://github.com/owlcs/owlapi/ -->
+
+

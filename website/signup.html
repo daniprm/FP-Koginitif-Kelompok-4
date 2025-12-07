@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Daftar - Sistem Rekomendasi Wisata Surabaya</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Feather Icons -->
+    <script src="https://unpkg.com/feather-icons"></script>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: 'Poppins', sans-serif;
+        background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);
+        min-height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 20px;
+      }
+
+      .signup-container {
+        background: white;
+        border-radius: 30px;
+        padding: 50px;
+        box-shadow: 0 30px 80px rgba(0, 0, 0, 0.3);
+        max-width: 500px;
+        width: 100%;
+        animation: fadeInUp 0.8s ease;
+      }
+
+      @keyframes fadeInUp {
+        from {
+          opacity: 0;
+          transform: translateY(30px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      .logo {
+        text-align: center;
+        margin-bottom: 35px;
+      }
+
+      .logo-icon {
+        width: 70px;
+        height: 70px;
+        margin: 0 auto 20px;
+        background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);
+        border-radius: 20px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        box-shadow: 0 8px 20px rgba(17, 153, 142, 0.3);
+      }
+
+      .logo-icon svg {
+        width: 40px;
+        height: 40px;
+        stroke: white;
+        stroke-width: 2;
+      }
+
+      .logo h1 {
+        color: #11998e;
+        font-size: 2em;
+        font-weight: 700;
+        margin-bottom: 8px;
+      }
+
+      .logo p {
+        color: #666;
+        font-size: 0.95em;
+      }
+
+      .form-group {
+        margin-bottom: 20px;
+      }
+
+      .form-group label {
+        display: block;
+        color: #333;
+        font-weight: 500;
+        margin-bottom: 8px;
+        font-size: 0.9em;
+      }
+
+      .form-group input {
+        width: 100%;
+        padding: 14px 18px;
+        border: 2px solid #e0e0e0;
+        border-radius: 12px;
+        font-size: 0.95em;
+        font-family: 'Poppins', sans-serif;
+        transition: all 0.3s ease;
+      }
+
+      .form-group input:focus {
+        outline: none;
+        border-color: #11998e;
+        box-shadow: 0 0 0 4px rgba(17, 153, 142, 0.1);
+      }
+
+      .signup-btn {
+        width: 100%;
+        padding: 16px;
+        background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);
+        color: white;
+        border: none;
+        border-radius: 12px;
+        font-size: 1.05em;
+        font-weight: 600;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        font-family: 'Poppins', sans-serif;
+        margin-top: 10px;
+      }
+
+      .signup-btn:hover:not(:disabled) {
+        transform: translateY(-2px);
+        box-shadow: 0 10px 30px rgba(17, 153, 142, 0.4);
+      }
+
+      .signup-btn:disabled {
+        opacity: 0.6;
+        cursor: not-allowed;
+        transform: none;
+      }
+
+      .message {
+        padding: 14px;
+        border-radius: 10px;
+        margin-bottom: 20px;
+        display: none;
+        font-size: 0.9em;
+        text-align: center;
+      }
+
+      .message.show {
+        display: block;
+      }
+
+      .error-message {
+        background: #fee;
+        color: #c33;
+        animation: shake 0.5s ease;
+      }
+
+      .success-message {
+        background: #f0fdf9;
+        color: #065f46;
+      }
+
+      @keyframes shake {
+        0%, 100% { transform: translateX(0); }
+        25% { transform: translateX(-10px); }
+        75% { transform: translateX(10px); }
+      }
+
+      .login-link {
+        text-align: center;
+        margin-top: 25px;
+        color: #666;
+        font-size: 0.9em;
+      }
+
+      .login-link a {
+        color: #11998e;
+        text-decoration: none;
+        font-weight: 600;
+        transition: color 0.3s ease;
+      }
+
+      .login-link a:hover {
+        color: #0f8074;
+        text-decoration: underline;
+      }
+
+      .loading-spinner {
+        border: 3px solid #f3f3f3;
+        border-top: 3px solid #11998e;
+        border-radius: 50%;
+        width: 30px;
+        height: 30px;
+        animation: spin 1s linear infinite;
+        margin: 0 auto;
+        display: none;
+      }
+
+      .loading-spinner.show {
+        display: block;
+      }
+
+      @keyframes spin {
+        0% { transform: rotate(0deg); }
+        100% { transform: rotate(360deg); }
+      }
+
+      .password-hint {
+        font-size: 0.8em;
+        color: #6b7280;
+        margin-top: 5px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="signup-container">
+      <div class="logo">
+        <div class="logo-icon">
+          <i data-feather="map-pin"></i>
+        </div>
+        <h1>Daftar Akun</h1>
+        <p>Sistem Rekomendasi Wisata Surabaya</p>
+      </div>
+
+      <div id="errorMessage" class="message error-message"></div>
+      <div id="successMessage" class="message success-message"></div>
+
+      <form id="signupForm">
+        <div class="form-group">
+          <label for="nama">Nama Lengkap</label>
+          <input
+            type="text"
+            id="nama"
+            name="nama"
+            placeholder="Masukkan nama lengkap"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="Masukkan email"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="password">Password</label>
+          <input
+            type="password"
+            id="password"
+            name="password"
+            placeholder="Minimal 6 karakter"
+            minlength="6"
+            required
+          />
+          <div class="password-hint">Password minimal 6 karakter</div>
+        </div>
+
+        <div class="form-group">
+          <label for="confirmPassword">Konfirmasi Password</label>
+          <input
+            type="password"
+            id="confirmPassword"
+            name="confirmPassword"
+            placeholder="Masukkan ulang password"
+            minlength="6"
+            required
+          />
+        </div>
+
+        <div class="loading-spinner" id="loading"></div>
+
+        <button type="submit" class="signup-btn" id="signupBtn">
+          Daftar Sekarang
+        </button>
+      </form>
+
+      <div class="login-link">
+        Sudah punya akun? <a href="login.html">Masuk di sini</a>
+      </div>
+    </div>
+
+    <script>
+      const API_URL = 'http://localhost:8080/api';
+
+      document
+        .getElementById('signupForm')
+        .addEventListener('submit', async (e) => {
+          e.preventDefault();
+
+          const nama = document.getElementById('nama').value;
+          const email = document.getElementById('email').value;
+          const password = document.getElementById('password').value;
+          const confirmPassword = document.getElementById('confirmPassword').value;
+          
+          const errorMessage = document.getElementById('errorMessage');
+          const successMessage = document.getElementById('successMessage');
+          const signupBtn = document.getElementById('signupBtn');
+          const loading = document.getElementById('loading');
+
+          // Reset messages
+          errorMessage.classList.remove('show');
+          successMessage.classList.remove('show');
+
+          // Validate passwords match
+          if (password !== confirmPassword) {
+            errorMessage.textContent = 'Password dan konfirmasi password tidak cocok';
+            errorMessage.classList.add('show');
+            return;
+          }
+
+          // Show loading
+          signupBtn.disabled = true;
+          signupBtn.textContent = 'Mendaftar...';
+          loading.classList.add('show');
+
+          try {
+            const response = await fetch(`${API_URL}/signup`, {
+              method: 'POST',
+              headers: {
+                'Content-Type': 'application/json',
+              },
+              body: JSON.stringify({ nama, email, password }),
+            });
+
+            const result = await response.json();
+
+            if (result.success) {
+              // Show success message
+              successMessage.textContent = 'Pendaftaran berhasil! Mengalihkan ke halaman login...';
+              successMessage.classList.add('show');
+              signupBtn.textContent = '✓ Berhasil!';
+
+              // Redirect to login after 2 seconds
+              setTimeout(() => {
+                window.location.href = 'login.html';
+              }, 2000);
+            } else {
+              // Show error
+              errorMessage.textContent = result.error || 'Pendaftaran gagal. Silakan coba lagi.';
+              errorMessage.classList.add('show');
+              signupBtn.disabled = false;
+              signupBtn.textContent = 'Daftar Sekarang';
+              loading.classList.remove('show');
+            }
+          } catch (error) {
+            console.error('Signup error:', error);
+            errorMessage.textContent = 'Terjadi kesalahan. Pastikan server API berjalan.';
+            errorMessage.classList.add('show');
+            signupBtn.disabled = false;
+            signupBtn.textContent = 'Daftar Sekarang';
+            loading.classList.remove('show');
+          }
+        });
+
+      // Initialize Feather icons
+      window.addEventListener('DOMContentLoaded', () => {
+        feather.replace();
+      });
+    </script>
+  </body>
+</html>

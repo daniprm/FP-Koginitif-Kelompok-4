@@ -1,0 +1,14 @@
+com\wisata\recommendation\config\WebConfig.class
+com\wisata\recommendation\dto\ApiResponse.class
+com\wisata\recommendation\model\User.class
+com\wisata\recommendation\config\WebConfig$1.class
+com\wisata\recommendation\model\Destination.class
+com\wisata\recommendation\service\RecommendationService.class
+com\wisata\recommendation\model\Preference.class
+com\wisata\recommendation\controller\PreferenceController.class
+com\wisata\recommendation\controller\AuthController.class
+com\wisata\recommendation\dto\RecommendationRequest.class
+com\wisata\recommendation\service\OntologyService.class
+com\wisata\recommendation\WisataRecommendationApplication.class
+com\wisata\recommendation\controller\RecommendationController.class
+com\wisata\recommendation\dto\LoginRequest.class
